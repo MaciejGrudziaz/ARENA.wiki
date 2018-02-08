@@ -14,7 +14,7 @@ In this tutorial I will be using Microsoft Visual Studio 2017 and the Windows 10
 
 ![](https://github.com/MaciejGrudziaz/ARENA/blob/master/TUTORIAL/tutorial_1.PNG)
 
-3. Add HEADERS, SRC, LOGS, MODELS and RESOURCES catalogues to the project's main catalogue.
+3. Add HEADERS, SRC, LOGS, MODELS and RESOURCES catalogues to the same catalogue as the *.vcxproj* file is located.
 
 4. Add all header files from HEADERS catalogue and source files from SRC to the project.
 
