@@ -9,6 +9,7 @@ In this tutorial I will be using Microsoft Visual Studio 2017 and the Windows 10
 ### Creating project
 
 1. Clone the ARENA repository to your local machine.
+
 2. Create blank project in Visual Studio:
 
 ![](https://github.com/MaciejGrudziaz/ARENA/blob/master/TUTORIAL/tutorial_1.PNG)
@@ -17,7 +18,12 @@ In this tutorial I will be using Microsoft Visual Studio 2017 and the Windows 10
 
 4. Add all header files from HEADERS catalogue and source files from SRC to the project.
 
-5. Add 
+5. Add HEADERS catalogue to the search path for include files.
+
+6. Add additonal libraries *opengl32.lib*, *glu32.lib*, *dinput8.lib* and *dxguid.lib* to the project.
+
+7. Now you can successfully build the project!
+   - If you want to run the game through the .exe file from the *Debug* or *Release* catalogues created by visual Studio you have to add also LOGS, MODELS and RESOURCES catalogues there!
 
 
 
