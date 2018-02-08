@@ -11,5 +11,7 @@ In this tutorial I will be using Microsoft Visual Studio 2017 and the Windows 10
 1. Clone the ARENA repository to your local machine.
 2. Create blank project in Visual Studio:
 
+![](https://github.com/MaciejGrudziaz/ARENA/blob/master/TUTORIAL/tutorial_1.PNG)
+
 
 
