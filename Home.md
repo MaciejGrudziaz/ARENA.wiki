@@ -34,7 +34,7 @@ The current state of the engine allows user to create simple 'game'. By using th
 
 **WARNING!**
 
-If you want to create your own 3D models go to the [part name] of the Wiki to check how to properly create a new model, so it can be properly read by the game engine!
+If you want to create your own 3D models go to the [page name] of the Wiki to check how to properly create a new model, so it can be properly read by the game engine!
 
 
 
