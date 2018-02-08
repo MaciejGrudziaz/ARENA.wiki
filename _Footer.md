@@ -1,1 +1,1 @@
-footer
+If you want to know more contact me on: maciejgrudziaz@gmail.com
