@@ -22,8 +22,19 @@ Things already done in the engine:
 - basic ingame *Console*
 
 #### CURRENT GOALS
+- [ ] Create menu
+- [ ] Create first version of AI for bots
+- [ ] Optimize the graphics display in OpenGL
+- [ ] Add multithread support
+- [ ] Add textures and animations [?]
 
 #### SUMMARY
+
+The current state of the engine allows user to create simple 'game'. By using the specified classes you can create controllable *Player* character and you can add simple *Bots* characters as a part of the environment. You can also create your own map using chosen 3D editor [like *Blender*] and import it to the game. With the *Additional Physics model* for *Bullet Collision* you can also add guns for ingame characters.
+
+**WARNING!**
+
+If you want to create your own 3D models go to the [part name] of the Wiki to check how to properly create a new model, so it can be properly read by the game engine!
 
 
 
