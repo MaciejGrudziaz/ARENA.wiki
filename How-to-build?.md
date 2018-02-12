@@ -30,7 +30,7 @@ In this tutorial I will be using Microsoft Visual Studio 2017 and the Windows 10
 ![](https://github.com/MaciejGrudziaz/ARENA/blob/master/TUTORIAL/tutorial_4.PNG)
 
 7. Now you can successfully build the project!
-   - If you want to run the game through the .exe file from the *Debug* or *Release* catalogues created by visual Studio you have to add also LOGS, MODELS and RESOURCES catalogues there!
+   - If you want to run the game through the .exe file from the *Debug* or *Release* catalogues created by Visual Studio you have to add also LOGS, MODELS and RESOURCES catalogues there!
 
 
 
